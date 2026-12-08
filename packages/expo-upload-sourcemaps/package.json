@@ -27,7 +27,7 @@
     "README.md"
   ],
   "dependencies": {
-    "@sentry/cli": "3.8.2"
+    "@sentry/cli": "3.8.4"
   },
   "peerDependencies": {
     "@expo/env": "*",
